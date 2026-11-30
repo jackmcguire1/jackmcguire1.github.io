@@ -760,12 +760,13 @@ fdir@^6.5.0:
   integrity sha512-tIbYtZbucOs0BRGqPJkshJUYdL+SDH7dVM8gjy+ERp3WAUjLEFJE+02kanyHtwjWOnwrKYBiwAmM0p4kLJAnXg==
 
 fontaine@^1.0.1:
-  version "1.0.3"
-  resolved "https://registry.yarnpkg.com/fontaine/-/fontaine-1.0.3.tgz#36b659083d110f142e53ff3f5715f0a70754a37c"
-  integrity sha512-mCeB9tcB2qeDJYVp/f55ZUQMOkOaZn4MFDlsCsy8Vggsju47egnH1+qzWwderp3BuX2EyezhdsjNX64df6M5mg==
+  version "1.1.0"
+  resolved "https://registry.yarnpkg.com/fontaine/-/fontaine-1.1.0.tgz#a1b9a9636fbbbed358c7ca470b96060f51f9a77e"
+  integrity sha512-vWhmaCmsCCoH2SWh31uZWS8IL7/qa0+dPrEWiAiHz+0epqiB6jexNsiTqg/ehnuZcJncxKhaygZkVzfmzDYxZQ==
   dependencies:
     "@capsizecss/unpack" "^4.0.0"
     css-tree "^3.1.0"
+    fontkitten "^1.0.3"
     magic-string "^1.0.0"
     unplugin "^3.0.0"
 
