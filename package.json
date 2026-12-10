@@ -14,7 +14,7 @@
     "format": "biome format --write ."
   },
   "dependencies": {
-    "@fontsource/roboto": "5.3.0",
+    "@fontsource/roboto": "5.3.1",
     "@mdi/font": "7.4.47",
     "@vue/devtools-api": "^8.2.1",
     "pinia": "^4.1.0",
