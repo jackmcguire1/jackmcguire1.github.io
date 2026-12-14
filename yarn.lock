@@ -722,9 +722,9 @@ fdir@^6.5.0:
   integrity sha512-tIbYtZbucOs0BRGqPJkshJUYdL+SDH7dVM8gjy+ERp3WAUjLEFJE+02kanyHtwjWOnwrKYBiwAmM0p4kLJAnXg==
 
 fontaine@^1.0.1:
-  version "1.1.0"
-  resolved "https://registry.yarnpkg.com/fontaine/-/fontaine-1.1.0.tgz#a1b9a9636fbbbed358c7ca470b96060f51f9a77e"
-  integrity sha512-vWhmaCmsCCoH2SWh31uZWS8IL7/qa0+dPrEWiAiHz+0epqiB6jexNsiTqg/ehnuZcJncxKhaygZkVzfmzDYxZQ==
+  version "1.1.1"
+  resolved "https://registry.yarnpkg.com/fontaine/-/fontaine-1.1.1.tgz#4f1ac5759864f5ad04d2e2a50ed88f13388e9773"
+  integrity sha512-90MV4zsRmjlkLIr+49iGOCM1T1EdLEoxEX+0sVFkk5+NRHnE73qJTSrxZjeDQ0YRFx+tr7xxRzdEHIPKT6icdw==
   dependencies:
     "@capsizecss/unpack" "^4.0.0"
     css-tree "^3.1.0"
