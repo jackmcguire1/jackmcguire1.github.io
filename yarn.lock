@@ -33,14 +33,7 @@
   resolved "https://registry.yarnpkg.com/@babel/helper-validator-identifier/-/helper-validator-identifier-8.1.5.tgz#e0c236cd4a9b73069d2dccb7d583f971af2b290c"
   integrity sha512-NRlPW1cWEuh3BRjDsro0vFFjKyqRKP4Xkan1CDcYu5igr4mXgnQ3xjWRTBl7gXyEX3UUvZl1MBbPPdqsTvPflg==
 
-"@babel/parser@^7.28.4", "@babel/parser@^7.28.5", "@babel/parser@^7.29.12":
-  version "7.29.18"
-  resolved "https://registry.yarnpkg.com/@babel/parser/-/parser-7.29.18.tgz#206f34b823f2fe4f4d4b14bd4e65690bf76e44fb"
-  integrity sha512-4FReFlhYgNWMP0TtJaRKdaaARKakI6Gy6j47eOX5fEqVDO3UyftaxM9vHWvGLgWcX88sYJ8w+3ofHuBTrrpXDA==
-  dependencies:
-    "@babel/types" "^7.29.18"
-
-"@babel/parser@^7.29.19":
+"@babel/parser@^7.28.4", "@babel/parser@^7.28.5", "@babel/parser@^7.29.12", "@babel/parser@^7.29.19":
   version "7.29.19"
   resolved "https://registry.yarnpkg.com/@babel/parser/-/parser-7.29.19.tgz#f30ac9cadcf53d9162953adebd75fe758b7cbdde"
   integrity sha512-zLFoY8ICIT25yZLAN+y6TwE6B2tCqS0N68EKlsIIaF+7l2uYt10aytozcrz8rd3NIyYSJmDPw1cGmsHj0ePprg==
@@ -48,9 +41,9 @@
     "@babel/types" "^7.29.18"
 
 "@babel/parser@^8.0.0", "@babel/parser@^8.1.0":
-  version "8.1.6"
-  resolved "https://registry.yarnpkg.com/@babel/parser/-/parser-8.1.6.tgz#615f5e927c0c5115e54f46469549daa66883d35a"
-  integrity sha512-ewaBwtMMn8yE9QWL1HFqeLuUYn+x99czIYeK+zy0Be6RvVsSLbXf8T9/MO4u9WUHBtmAfjLbIBNbQUvPuDRE/Q==
+  version "8.1.7"
+  resolved "https://registry.yarnpkg.com/@babel/parser/-/parser-8.1.7.tgz#155a96403911de0bb99dadec5c3fb1c949492f25"
+  integrity sha512-IeoTsDpexObyay4A7bgKja/7NjfJ1rJiDylxwudtKuNwDB9LTjZfe+KCzqIGVL4hIr6QGAdpPWtiJwZdaivP/Q==
   dependencies:
     "@babel/types" "^8.1.6"
 
