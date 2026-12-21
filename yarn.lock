@@ -556,9 +556,9 @@
     upath "^2.0.1"
 
 "@vuetify/v0@^1.2.3":
-  version "1.4.0"
-  resolved "https://registry.yarnpkg.com/@vuetify/v0/-/v0-1.4.0.tgz#5189451fe556c460c6cd0f67153ea469326e0040"
-  integrity sha512-Kwk1RAYkCY7r+30iFi+UtSRLkI75qF1uhmPPA33fcHHbafkXUWb+FV3RkASSAVb8ZusLkk2vY3ZqWPy0iaYADg==
+  version "1.5.0"
+  resolved "https://registry.yarnpkg.com/@vuetify/v0/-/v0-1.5.0.tgz#7aee2fc9316f4c7c995ac8745fb9783890ea7682"
+  integrity sha512-GVlMN06S42THo1Uf++0RTo7kpQ1CL2eUzBg2KlxItrVcU9wiRTgEFNVm6gxYYmBJd47ZoVsPsjTy98hLVkWDAw==
 
 acorn@^8.15.0, acorn@^8.16.0, acorn@^8.18.0:
   version "8.19.2"
