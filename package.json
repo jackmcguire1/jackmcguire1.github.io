@@ -18,8 +18,8 @@
     "@mdi/font": "7.4.47",
     "@vue/devtools-api": "^8.2.1",
     "pinia": "^4.1.1",
-    "vue": "^3.5.47",
-    "vue-router": "^5.7.1",
+    "vue": "^3.5.48",
+    "vue-router": "^5.7.5",
     "vuetify": "^4.4.1"
   },
   "devDependencies": {
