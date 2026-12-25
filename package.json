@@ -29,7 +29,7 @@
     "@vitejs/plugin-vue": "^6.1.2",
     "@vue/tsconfig": "^0.9.1",
     "npm-run-all2": "^9.1.0",
-    "sass-embedded": "^2.2.0",
+    "sass-embedded": "^2.3.0",
     "typescript": "~6.0.3",
     "unplugin-auto-import": "^21.1.0",
     "unplugin-fonts": "^2.1.0",
