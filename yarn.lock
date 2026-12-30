@@ -116,10 +116,10 @@
   dependencies:
     fontkitten "^1.0.3"
 
-"@fontsource/roboto@6.0.0":
-  version "6.0.0"
-  resolved "https://registry.yarnpkg.com/@fontsource/roboto/-/roboto-6.0.0.tgz#48c096e350bb12d139c7887aec4d1aa6bb2f54b1"
-  integrity sha512-uqV0HuNQAONFeDFZ/cxkoT4pC0ftETpTV9E5Gj2djuFqQFW+DCrIxpokx7z/vSMu9s5FubN2UOpFiVocUD/QhQ==
+"@fontsource/roboto@6.0.1":
+  version "6.0.1"
+  resolved "https://registry.yarnpkg.com/@fontsource/roboto/-/roboto-6.0.1.tgz#248aa0e3e6c87bc90381b540d0ab96cbbc53f05a"
+  integrity sha512-vdcvuq21Y9QqxGDDIbS/vMvTO/XtuaTmDawxeHVno6xX2gTKclNu6JFJZchD+PIgaja1Gh+LUezJVy9A0xLAZA==
 
 "@jridgewell/gen-mapping@^0.3.12", "@jridgewell/gen-mapping@^0.3.5":
   version "0.3.13"
